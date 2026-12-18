@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ecotrack-en206
+    runtime: python
+    buildCommand: ""
+    startCommand: python app.py
+    envVars:
+      - key: ECOTRACK_HOST
+        value: 0.0.0.0
+      - key: GEMINI_API_KEY
+        sync: false

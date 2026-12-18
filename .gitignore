@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/uploads/*
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+.DS_Store
+*.log
