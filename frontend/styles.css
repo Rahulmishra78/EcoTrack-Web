@@ -475,6 +475,8 @@ textarea:focus-visible {
   border-radius: var(--radius-lg);
   padding: 1.25rem;
   box-shadow: var(--shadow-sm);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .card + .card {
@@ -1250,6 +1252,8 @@ td code {
   .main-column,
   .sidebar.collapsed ~ .main-column {
     margin-left: 0;
+    width: 100%;
+    min-width: 0;
     max-width: 100%;
   }
   .desktop-topbar {
